@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KPRCAS Login</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background: linear-gradient(135deg, #1f4e79, #2e8b57);
+    }
+
+    .login-container{
+        background:#fff;
+        padding:40px;
+        width:350px;
+        border-radius:15px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        text-align:center;
+    }
+
+    .logo{
+        width:120px;
+        margin-bottom:15px;
+    }
+
+    h2{
+        color:#1f4e79;
+        margin-bottom:20px;
+    }
+
+    .input-group{
+        margin-bottom:15px;
+        text-align:left;
+    }
+
+    .input-group label{
+        display:block;
+        margin-bottom:5px;
+        font-weight:bold;
+        color:#333;
+    }
+
+    .input-group input{
+        width:100%;
+        padding:10px;
+        border:1px solid #ccc;
+        border-radius:8px;
+        outline:none;
+    }
+
+    .input-group input:focus{
+        border-color:#1f4e79;
+    }
+
+    .login-btn{
+        width:100%;
+        padding:12px;
+        background:#1f4e79;
+        color:white;
+        border:none;
+        border-radius:8px;
+        cursor:pointer;
+        font-size:16px;
+        transition:0.3s;
+    }
+
+    .login-btn:hover{
+        background:#163a5c;
+    }
+
+    .footer{
+        margin-top:15px;
+        font-size:14px;
+        color:#666;
+    }
+</style>
+</head>
+<body>
+
+<div class="login-container">
+    <img src="logo.png" alt="KPRCAS Logo" class="logo">
+
+    <h2>KPRCAS Login</h2>
+
+    <form>
+        <div class="input-group">
+            <label>Username</label>
+            <input type="text" placeholder="Enter Username" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter Password" required>
+        </div>
+
+        <button type="submit" class="login-btn">Login</button>
+    </form>
+
+    <div class="footer">
+        Learn Beyond
+    </div>
+</div>
+
+</body>
+</html>
